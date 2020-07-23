@@ -3,6 +3,8 @@ Welcome to the timeline wiki!
 ## イメージ
 歴史の年表みたいなのを自由に作成・可視化できるようにしたい。
 
+参考: [material-ui](https://material-ui.com/components/timeline/)
+
 ## データ構造
 年表をイベントの配列と考える。
 
@@ -26,3 +28,5 @@ Welcome to the timeline wiki!
 ## 可視化
 - スクロールの向きは縦か横か
 - 感覚は実期間に比例させるのか、情報密度に応じて伸縮させるのか、両方対応するのか
+- 粒度や精度が異なる場合の順序
+- 畳めるようにしたい
